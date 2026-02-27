@@ -3,114 +3,240 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jaapak – Legal Information</title>
-    <meta name="description" content="Legal information, Privacy Policy, and Terms &amp; Conditions for Jaapak – Spiritual Counter App.">
+    <title>Jaapak — A Companion for Your Practice</title>
+    <meta name="description" content="Jaapak is a minimalist mantra and meditation counter designed to help you stay present, focused, and consistent in your spiritual practice.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://jaapak.github.io/jaapak-legal/">
-    <style>
-        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-            line-height: 1.7;
-            color: #1a1a1a;
-            background: #fafafa;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-        }
-        header {
-            background: #2e7d32;
-            color: #fff;
-            padding: 3rem 1.5rem 2.5rem;
-            text-align: center;
-        }
-        header h1 { font-size: 2rem; font-weight: 700; margin-bottom: 0.5rem; }
-        header p { font-size: 1rem; opacity: 0.9; }
-        main {
-            max-width: 600px;
-            margin: 2.5rem auto;
-            padding: 0 1.5rem;
-            flex: 1;
-        }
-        .intro {
-            text-align: center;
-            margin-bottom: 2rem;
-            font-size: 0.95rem;
-            color: #444;
-        }
-        .card-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1.25rem;
-        }
-        .card {
-            background: #fff;
-            border: 1px solid #e0e0e0;
-            border-radius: 10px;
-            padding: 1.75rem 1.25rem;
-            text-align: center;
-            text-decoration: none;
-            color: inherit;
-            transition: box-shadow 0.2s ease, border-color 0.2s ease;
-        }
-        .card:hover {
-            border-color: #2e7d32;
-            box-shadow: 0 4px 16px rgba(46, 125, 50, 0.12);
-        }
-        .card-icon {
-            font-size: 2.25rem;
-            margin-bottom: 0.75rem;
-            display: block;
-        }
-        .card h2 {
-            font-size: 1.05rem;
-            font-weight: 600;
-            color: #2e7d32;
-            margin-bottom: 0.4rem;
-        }
-        .card p {
-            font-size: 0.85rem;
-            color: #666;
-        }
-        footer {
-            text-align: center;
-            padding: 1.5rem;
-            font-size: 0.85rem;
-            color: #666;
-            border-top: 1px solid #e0e0e0;
-            margin-top: auto;
-        }
-        @media (max-width: 480px) {
-            .card-grid { grid-template-columns: 1fr; }
-            header h1 { font-size: 1.6rem; }
-        }
-    </style>
+    <meta property="og:title" content="Jaapak — A Companion for Your Practice">
+    <meta property="og:description" content="A minimalist mantra and meditation counter for focused spiritual practice.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jaapak.github.io/jaapak-legal/">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <h1>Jaapak</h1>
-        <p>Spiritual Counter App &ndash; Legal Information</p>
-    </header>
-    <main>
-        <p class="intro">
-            Welcome to the legal information page for Jaapak. Please review our policies below.
-        </p>
-        <div class="card-grid">
-            <a href="privacy-policy.html" class="card">
-                <span class="card-icon" aria-hidden="true">&#128274;</span>
-                <h2>Privacy Policy</h2>
-                <p>How we handle your data and protect your privacy.</p>
-            </a>
-            <a href="terms-and-conditions.html" class="card">
-                <span class="card-icon" aria-hidden="true">&#128220;</span>
-                <h2>Terms &amp; Conditions</h2>
-                <p>Rules and guidelines for using Jaapak.</p>
+
+    <!-- Navigation -->
+    <nav class="site-nav">
+        <div class="container">
+            <a href="index.html" class="nav-brand"><span>Jaapak</span></a>
+            <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Toggle navigation">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="6" x2="21" y2="6"/>
+                    <line x1="3" y1="12" x2="21" y2="12"/>
+                    <line x1="3" y1="18" x2="21" y2="18"/>
+                </svg>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="privacy-policy.html">Privacy</a></li>
+                <li><a href="terms-and-conditions.html">Terms</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-badge">Spiritual Counter App</div>
+            <h1>Not Just a Counter.<br>A <em>Companion</em> for Your Practice.</h1>
+            <p class="hero-sub">
+                Jaapak is a minimalist mantra and meditation counter designed to help you stay present, focused, and consistent.
+            </p>
+            <a href="https://play.google.com/store/apps/details?id=com.satish.jaapak" class="hero-cta">
+                Get it on Google Play &rarr;
             </a>
         </div>
-    </main>
-    <footer>
-        &copy; 2026 Satish Sahu. All rights reserved. &nbsp;|&nbsp;
-        Contact: <a href="mailto:satish86sahu@gmail.com" style="color:#2e7d32;">satish86sahu@gmail.com</a>
+    </section>
+
+    <!-- Philosophy -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="philosophy">
+                <blockquote>
+                    Every japa is a seed planted in silence. Jaapak does not count for you &mdash; it holds space while you do the work. The discipline is yours. The stillness is yours. We simply keep the number so you can stay present.
+                </blockquote>
+                <cite>&mdash; The intention behind Jaapak</cite>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Features</div>
+                <h2>Everything you need. Nothing you don't.</h2>
+                <p>Built for focus, designed for calm. No distractions, no clutter.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">&#128331;</div>
+                    <h3>Clean Mantra Counting</h3>
+                    <p>Tap to count. That's it. A single, focused interaction that keeps you in your practice.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">&#128718;</div>
+                    <h3>Mala Tracking</h3>
+                    <p>Automatic 108-count mala cycles with gentle haptic feedback when you complete each round.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">&#127793;</div>
+                    <h3>Rank Progression</h3>
+                    <p>Your dedication earns recognition. Progress from First Japa through Sadhak to Supreme.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">&#128246;</div>
+                    <h3>Offline First</h3>
+                    <p>Works entirely without internet. Your data stays on your device, always accessible.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">&#127925;</div>
+                    <h3>Ambient Sounds</h3>
+                    <p>Immersive background ambience to deepen your meditation and create a sacred space.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">&#128274;</div>
+                    <h3>Privacy First</h3>
+                    <p>No accounts, no tracking, no data collection. Your spiritual journey stays yours alone.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ranking Journey -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Your Journey</div>
+                <h2>The Ranking Path</h2>
+                <p>Every japa counts. Your consistency is honoured with a rank that reflects your dedication.</p>
+            </div>
+            <div class="rank-timeline">
+                <div class="rank-step">
+                    <div class="rank-marker">
+                        <div class="rank-dot"></div>
+                        <div class="rank-line"></div>
+                    </div>
+                    <div class="rank-content">
+                        <h4>First Japa</h4>
+                        <p>Your very first count. The journey of a thousand miles begins with a single step.</p>
+                    </div>
+                </div>
+                <div class="rank-step">
+                    <div class="rank-marker">
+                        <div class="rank-dot"></div>
+                        <div class="rank-line"></div>
+                    </div>
+                    <div class="rank-content">
+                        <h4>First Mala</h4>
+                        <p>108 counts complete. You have finished your first full mala cycle.</p>
+                    </div>
+                </div>
+                <div class="rank-step">
+                    <div class="rank-marker">
+                        <div class="rank-dot"></div>
+                        <div class="rank-line"></div>
+                    </div>
+                    <div class="rank-content">
+                        <h4>Thousand Club</h4>
+                        <p>1,000 japas. Consistency is taking root. The habit is forming.</p>
+                    </div>
+                </div>
+                <div class="rank-step">
+                    <div class="rank-marker">
+                        <div class="rank-dot"></div>
+                        <div class="rank-line"></div>
+                    </div>
+                    <div class="rank-content">
+                        <h4>Sadhak</h4>
+                        <p>100,000 japas. You are now a practitioner. Discipline has become devotion.</p>
+                    </div>
+                </div>
+                <div class="rank-step">
+                    <div class="rank-marker">
+                        <div class="rank-dot"></div>
+                        <div class="rank-line"></div>
+                    </div>
+                    <div class="rank-content">
+                        <h4>Bhakt</h4>
+                        <p>500,000 japas. Deep devotion. Your practice speaks louder than any words.</p>
+                    </div>
+                </div>
+                <div class="rank-step">
+                    <div class="rank-marker">
+                        <div class="rank-dot"></div>
+                        <div class="rank-line"></div>
+                    </div>
+                    <div class="rank-content">
+                        <h4>Mahasadhak</h4>
+                        <p>2,000,000 japas. Extraordinary dedication. You walk the path few have walked.</p>
+                    </div>
+                </div>
+                <div class="rank-step">
+                    <div class="rank-marker">
+                        <div class="rank-dot"></div>
+                    </div>
+                    <div class="rank-content">
+                        <h4>Supreme</h4>
+                        <p>5,000,000 japas. The highest honour. A lifetime of practice distilled into presence.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Privacy Commitment -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Our Promise</div>
+                <h2>Your Privacy is Sacred</h2>
+                <p>Spiritual practice is deeply personal. We honour that completely.</p>
+            </div>
+            <div class="commitment-grid">
+                <div class="commitment-item">
+                    <span class="commitment-icon">&#128683;</span>
+                    <h4>No Data Selling</h4>
+                    <p>We never sell, share, or monetise your data. Period.</p>
+                </div>
+                <div class="commitment-item">
+                    <span class="commitment-icon">&#128373;</span>
+                    <h4>No Tracking</h4>
+                    <p>No analytics, no user profiles, no behaviour tracking.</p>
+                </div>
+                <div class="commitment-item">
+                    <span class="commitment-icon">&#128225;</span>
+                    <h4>Offline First</h4>
+                    <p>Everything works without internet. Your data never leaves your phone.</p>
+                </div>
+                <div class="commitment-item">
+                    <span class="commitment-icon">&#128591;</span>
+                    <h4>Respect First</h4>
+                    <p>Your practice, your data, your choice. Always.</p>
+                </div>
+            </div>
+            <div class="legal-links">
+                <a href="privacy-policy.html" class="legal-link">&#128274; Privacy Policy</a>
+                <a href="terms-and-conditions.html" class="legal-link">&#128220; Terms &amp; Conditions</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-inner">
+                <ul class="footer-links">
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+                </ul>
+                <p>
+                    &copy; 2026 Jaapak by Satish Sahu. All rights reserved.<br>
+                    Contact: <a href="mailto:satish86sahu@gmail.com">satish86sahu@gmail.com</a>
+                </p>
+            </div>
+        </div>
     </footer>
+
 </body>
 </html>

@@ -3,258 +3,187 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy – Jaapak</title>
-    <meta name="description" content="Privacy Policy for Jaapak – Spiritual Counter App. Learn how we handle your data.">
+    <title>Privacy Policy — Jaapak</title>
+    <meta name="description" content="Privacy Policy for Jaapak — Spiritual Counter App. Learn how we handle your data and protect your privacy.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://jaapak.github.io/jaapak-legal/privacy-policy.html">
-    <style>
-        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-            line-height: 1.7;
-            color: #1a1a1a;
-            background: #fafafa;
-        }
-        header {
-            background: #2e7d32;
-            color: #fff;
-            padding: 2rem 1.5rem;
-            text-align: center;
-        }
-        header h1 { font-size: 1.75rem; font-weight: 700; margin-bottom: 0.25rem; }
-        header p { font-size: 0.95rem; opacity: 0.9; }
-        nav {
-            background: #256427;
-            padding: 0.6rem 1.5rem;
-            text-align: center;
-        }
-        nav a {
-            color: #c8e6c9;
-            text-decoration: none;
-            margin: 0 0.75rem;
-            font-size: 0.9rem;
-        }
-        nav a:hover { color: #fff; text-decoration: underline; }
-        main {
-            max-width: 780px;
-            margin: 2rem auto;
-            padding: 0 1.5rem 3rem;
-        }
-        h2 {
-            font-size: 1.35rem;
-            color: #2e7d32;
-            margin: 2rem 0 0.75rem;
-            padding-bottom: 0.35rem;
-            border-bottom: 2px solid #e8f5e9;
-        }
-        h3 {
-            font-size: 1.1rem;
-            color: #333;
-            margin: 1.25rem 0 0.5rem;
-        }
-        p, li { font-size: 0.95rem; margin-bottom: 0.6rem; }
-        ul { padding-left: 1.5rem; margin-bottom: 1rem; }
-        .effective-date {
-            background: #e8f5e9;
-            padding: 0.75rem 1rem;
-            border-radius: 6px;
-            font-size: 0.9rem;
-            margin-bottom: 1.5rem;
-        }
-        .contact-box {
-            background: #f5f5f5;
-            border-left: 4px solid #2e7d32;
-            padding: 1rem 1.25rem;
-            border-radius: 4px;
-            margin-top: 1rem;
-        }
-        footer {
-            text-align: center;
-            padding: 1.5rem;
-            font-size: 0.85rem;
-            color: #666;
-            border-top: 1px solid #e0e0e0;
-        }
-        @media (max-width: 600px) {
-            header h1 { font-size: 1.4rem; }
-            main { padding: 0 1rem 2rem; }
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <h1>Privacy Policy</h1>
-        <p>Jaapak &ndash; Spiritual Counter App</p>
-    </header>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
-    </nav>
-    <main>
-        <div class="effective-date">
-            <strong>Effective Date:</strong> 27 February 2026 &nbsp;|&nbsp;
-            <strong>Last Updated:</strong> 27 February 2026
+
+    <!-- Navigation -->
+    <nav class="site-nav">
+        <div class="container">
+            <a href="index.html" class="nav-brand"><span>Jaapak</span></a>
+            <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Toggle navigation">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="6" x2="21" y2="6"/>
+                    <line x1="3" y1="12" x2="21" y2="12"/>
+                    <line x1="3" y1="18" x2="21" y2="18"/>
+                </svg>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="privacy-policy.html" class="active">Privacy</a></li>
+                <li><a href="terms-and-conditions.html">Terms</a></li>
+            </ul>
         </div>
+    </nav>
 
-        <h2>1. Introduction</h2>
-        <p>
-            Jaapak (&ldquo;the App&rdquo;) is a spiritual counter application developed by
-            Satish Sahu (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;). This Privacy
-            Policy explains how we handle information when you use our App. We are committed to
-            protecting your privacy and being transparent about our data practices.
-        </p>
-        <p>
-            By using Jaapak, you agree to the practices described in this Privacy Policy. If you
-            do not agree, please do not use the App.
-        </p>
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Privacy Policy</h1>
+            <p>How we handle your data and protect your privacy</p>
+        </div>
+    </div>
 
-        <h2>2. Information Collection &amp; Use</h2>
-        <p>
-            Jaapak is designed with privacy at its core. We do <strong>not</strong> collect, transmit,
-            or store any personal information on external servers. Specifically:
-        </p>
-        <ul>
-            <li>We do not collect names, email addresses, phone numbers, or any personally identifiable information.</li>
-            <li>We do not use analytics services or tracking tools.</li>
-            <li>We do not create user accounts or require registration.</li>
-            <li>We do not access your contacts, location, or browsing history.</li>
-            <li>All spiritual practice data (counts, sessions, preferences) remains entirely on your device.</li>
-        </ul>
+    <!-- Content -->
+    <main>
+        <div class="container">
+            <div class="legal-content">
+                <div class="effective-date">
+                    <strong>Effective Date:</strong> 27 February 2026 &nbsp;&middot;&nbsp;
+                    <strong>Last Updated:</strong> 27 February 2026
+                </div>
 
-        <h2>3. Local Data Storage</h2>
-        <p>
-            All data generated by the App &mdash; including japa counts, session history, settings,
-            and preferences &mdash; is stored locally on your device using standard Android storage
-            mechanisms. This data is not transmitted to any server or third party.
-        </p>
-        <p>
-            If you uninstall the App, all locally stored data will be permanently deleted unless
-            you have created a backup using the App&rsquo;s optional Google Drive backup feature. When
-            using Google Drive backup, your data is stored in your own Google Drive account and is
-            governed by Google&rsquo;s Privacy Policy.
-        </p>
+                <h2>1. Introduction</h2>
+                <p>
+                    Jaapak (&ldquo;the App&rdquo;) is a spiritual counter application developed by
+                    Satish Sahu (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;). This Privacy
+                    Policy explains how we handle information when you use our App. We are committed to
+                    protecting your privacy and being transparent about our data practices.
+                </p>
+                <p>
+                    By using Jaapak, you agree to the practices described in this Privacy Policy. If you
+                    do not agree, please do not use the App.
+                </p>
 
-        <h2>4. Permissions</h2>
-        <p>The App may request the following device permissions. Each is used only for its stated purpose:</p>
+                <h2>2. Information Collection &amp; Use</h2>
+                <p>
+                    Jaapak is designed with privacy at its core. We do <strong>not</strong> collect, transmit,
+                    or store any personal information on external servers. Specifically:
+                </p>
+                <ul>
+                    <li>We do not collect names, email addresses, phone numbers, or any personally identifiable information.</li>
+                    <li>We do not use analytics services or tracking tools.</li>
+                    <li>We do not create user accounts or require registration.</li>
+                    <li>We do not access your contacts, location, or browsing history.</li>
+                    <li>All spiritual practice data (counts, sessions, preferences) remains entirely on your device.</li>
+                </ul>
 
-        <h3>4.1 Camera</h3>
-        <p>
-            Used only if you choose to take a profile photo within the App. The camera is accessed
-            only at the moment you explicitly initiate a photo capture. No images are transmitted
-            externally.
-        </p>
+                <h2>3. Local Data Storage</h2>
+                <p>
+                    All data generated by the App &mdash; including japa counts, session history, settings,
+                    and preferences &mdash; is stored locally on your device using standard Android storage
+                    mechanisms. This data is not transmitted to any server or third party.
+                </p>
+                <p>
+                    If you uninstall the App, all locally stored data will be permanently deleted unless
+                    you have created a backup. When cloud backup features become available in a future update,
+                    your backup data will be stored in your own personal cloud storage account and governed
+                    by that provider&rsquo;s privacy policy.
+                </p>
 
-        <h3>4.2 Storage / Media Access</h3>
-        <p>
-            Used only if you choose to select a profile photo from your device gallery. The App
-            accesses only the specific image you select. No other files are read or modified.
-        </p>
+                <h2>4. Permissions</h2>
+                <p>The App may request the following device permissions. Each is used only for its stated purpose:</p>
 
-        <h3>4.3 Notifications</h3>
-        <p>
-            Used only if you enable reminders or notifications within the App settings. All
-            notifications are generated locally on your device; no push notification service is used.
-        </p>
+                <h3>4.1 Camera</h3>
+                <p>
+                    Used only if you choose to take a profile photo within the App. The camera is accessed
+                    only at the moment you explicitly initiate a photo capture. No images are transmitted
+                    externally.
+                </p>
 
-        <h3>4.4 Internet Access</h3>
-        <p>
-            Used solely for displaying advertisements and for the optional Google Drive backup feature.
-            No personal data is transmitted by the App itself.
-        </p>
+                <h3>4.2 Storage / Media Access</h3>
+                <p>
+                    Used only if you choose to select a profile photo from your device gallery. The App
+                    accesses only the specific image you select. No other files are read or modified.
+                </p>
 
-        <h3>4.5 Foreground Service</h3>
-        <p>
-            Used to keep counting sessions active when the App is in the background. This ensures
-            your spiritual practice is not interrupted.
-        </p>
+                <h3>4.3 Notifications</h3>
+                <p>
+                    Used only if you enable reminders or notifications within the App settings. All
+                    notifications are generated locally on your device; no push notification service is used.
+                </p>
 
-        <h2>5. Advertising</h2>
-        <p>
-            Jaapak displays advertisements provided by Google AdMob. AdMob is a third-party
-            advertising service operated by Google LLC. AdMob may collect and use certain data to
-            serve relevant ads, including:
-        </p>
-        <ul>
-            <li>Device identifiers (such as the Android Advertising ID)</li>
-            <li>IP address</li>
-            <li>General device information (model, operating system version)</li>
-        </ul>
-        <p>
-            This data collection is governed by Google&rsquo;s Privacy Policy:
-            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
-                https://policies.google.com/privacy
-            </a>
-        </p>
-        <p>
-            You may opt out of personalised advertising by adjusting your device settings under
-            <strong>Settings &gt; Google &gt; Ads &gt; Opt out of Ads Personalisation</strong>,
-            or by visiting
-            <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">
-                Google Ads Settings</a>.
-        </p>
-        <p>
-            The App developer (Satish Sahu) does not have access to any data collected by AdMob.
-        </p>
+                <h3>4.4 Internet Access</h3>
+                <p>
+                    Required for core app functionality and for future optional cloud backup features.
+                    No personal data is transmitted by the App itself.
+                </p>
 
-        <h2>6. Data Security</h2>
-        <p>
-            Since all App data is stored locally on your device, its security is maintained by your
-            device&rsquo;s built-in security features (screen lock, encryption, etc.). We recommend
-            keeping your device software up to date and using a secure lock screen.
-        </p>
-        <p>
-            While no method of electronic storage is 100% secure, we have designed the App to
-            minimise data exposure by avoiding external data transmission entirely.
-        </p>
+                <h2>5. Third-Party Services</h2>
+                <p>The App uses the following third-party services:</p>
+                <ul>
+                    <li>
+                        <strong>Google Play Services</strong> &ndash; for core app functionality
+                        (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>)
+                    </li>
+                </ul>
+                <p>
+                    Additional third-party services (such as cloud backup or advertising) may be introduced
+                    in future updates. This Privacy Policy will be updated accordingly before any such services
+                    are activated.
+                </p>
 
-        <h2>7. Children&rsquo;s Privacy</h2>
-        <p>
-            Jaapak is not intended for use by children under the age of 13. We do not knowingly
-            collect personal information from children under 13. If you are a parent or guardian
-            and believe your child has provided personal information through the App, please
-            contact us so we can take appropriate action.
-        </p>
+                <h2>6. Data Security</h2>
+                <p>
+                    Since all App data is stored locally on your device, its security is maintained by your
+                    device&rsquo;s built-in security features (screen lock, encryption, etc.). We recommend
+                    keeping your device software up to date and using a secure lock screen.
+                </p>
+                <p>
+                    While no method of electronic storage is 100% secure, we have designed the App to
+                    minimise data exposure by avoiding external data transmission entirely.
+                </p>
 
-        <h2>8. Third-Party Services</h2>
-        <p>The App uses the following third-party services that may collect information:</p>
-        <ul>
-            <li>
-                <strong>Google AdMob</strong> &ndash; for advertising
-                (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>)
-            </li>
-            <li>
-                <strong>Google Play Services</strong> &ndash; for core app functionality
-                (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>)
-            </li>
-            <li>
-                <strong>Google Drive API</strong> &ndash; for optional backup and restore, only when
-                you explicitly sign in
-                (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>)
-            </li>
-        </ul>
+                <h2>7. Children&rsquo;s Privacy</h2>
+                <p>
+                    Jaapak is not intended for use by children under the age of 13. We do not knowingly
+                    collect personal information from children under 13. If you are a parent or guardian
+                    and believe your child has provided personal information through the App, please
+                    contact us so we can take appropriate action.
+                </p>
 
-        <h2>9. Changes to This Privacy Policy</h2>
-        <p>
-            We may update this Privacy Policy from time to time. Any changes will be reflected on
-            this page with an updated &ldquo;Last Updated&rdquo; date. We encourage you to review
-            this page periodically. Continued use of the App after changes constitutes acceptance
-            of the updated policy.
-        </p>
+                <h2>8. Changes to This Privacy Policy</h2>
+                <p>
+                    We may update this Privacy Policy from time to time. Any changes will be reflected on
+                    this page with an updated &ldquo;Last Updated&rdquo; date. We encourage you to review
+                    this page periodically. Continued use of the App after changes constitutes acceptance
+                    of the updated policy.
+                </p>
 
-        <h2>10. Contact Information</h2>
-        <p>
-            If you have any questions, concerns, or requests regarding this Privacy Policy, please
-            contact us:
-        </p>
-        <div class="contact-box">
-            <p><strong>Developer:</strong> Satish Sahu</p>
-            <p><strong>Email:</strong> <a href="mailto:satish86sahu@gmail.com">satish86sahu@gmail.com</a></p>
-            <p><strong>Country:</strong> India</p>
+                <h2>9. Contact Information</h2>
+                <p>
+                    If you have any questions, concerns, or requests regarding this Privacy Policy, please
+                    contact us:
+                </p>
+                <div class="contact-box">
+                    <p><strong>Developer:</strong> Satish Sahu</p>
+                    <p><strong>Email:</strong> <a href="mailto:satish86sahu@gmail.com">satish86sahu@gmail.com</a></p>
+                    <p><strong>Country:</strong> India</p>
+                </div>
+            </div>
         </div>
     </main>
-    <footer>
-        &copy; 2026 Satish Sahu. All rights reserved. &nbsp;|&nbsp; Jaapak &ndash; Spiritual Counter App
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-inner">
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+                </ul>
+                <p>
+                    &copy; 2026 Jaapak by Satish Sahu. All rights reserved.<br>
+                    Contact: <a href="mailto:satish86sahu@gmail.com">satish86sahu@gmail.com</a>
+                </p>
+            </div>
+        </div>
     </footer>
+
 </body>
 </html>
